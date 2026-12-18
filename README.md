@@ -5,7 +5,7 @@
 ###
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Hey+there+%F0%9F%91%8B+I'm+Aziz;Coding+all+week...;Fishing+all+weekend...+%F0%9F%8E%A3;Same+patience,+different+waters." />
+  <img src="beach-coder.svg" />
 </div>
 
 ###

@@ -1,12 +1,10 @@
 <div align="center">
-  <img src="assets/beach-coder.svg" width="100%" alt="Pixel art: coding on the beach with a fishing rod" />
+  <img src="beach-coder.svg" width="100%" alt="Pixel art: coding on the beach with a fishing rod" />
 </div>
 
 ###
 
-<div align="center">
-  <img src="beach-coder.svg" />
-</div>
+
 
 ###
 

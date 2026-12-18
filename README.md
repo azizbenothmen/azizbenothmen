@@ -28,7 +28,6 @@
 
 <p align="left">
 - 💻 Software Engineering student<br>
-- 🎣 Coding all week, fishing all weekend<br>
 - 📚 Currently learning Devops<br>
 - 📫 aziz.benothmen2002@gmail.com
 </p>

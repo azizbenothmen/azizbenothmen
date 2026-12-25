@@ -71,7 +71,7 @@
 ###
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=azizbenothmen&locale=en&mode=daily&hide_border=false&border_radius=5&order=3&background=0A2540&ring=00B4D8&fire=48CAE4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=90E0EF&sideLabels=90E0EF&dates=ADE8F4&stroke=0077B6" height="150" alt="streak graph" />
+ <img src="https://streak-stats.demolab.com?user=azizbenothmen&locale=en&mode=daily&hide_border=false&border_radius=5&background=0A2540&ring=00B4D8&fire=48CAE4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=90E0EF&sideLabels=90E0EF&dates=ADE8F4&stroke=0077B6&v=2" height="150" alt="streak graph" />
 </div>
 
 ###

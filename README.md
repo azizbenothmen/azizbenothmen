@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="beach-coder.svg" width="100%" alt="Pixel art: coding on the beach with a fishing rod" />
+  <img src="beach-coder-2027.svg" width="100%" alt="Pixel art: coding on the beach with a fishing rod" />
 </div>
 
 ###
